@@ -1,0 +1,7 @@
+Dataset,Alloy,Tracks (n),Power (W),Speed (mm/s),Beam Diameter (um),Layer (um),Role,Conduction (D/W<=0.75),Deep (D/W>0.75),DOI
+Ti64-A,Ti-6Al-4V,16,50-195,500-1200,Not given (100 assumed),30,Calibration + Test,15,1,10.1007/s40964-017-0030-2
+SS316L-A,SS316L,6,200,850-1600,90.0,30,Calibration,4,2,10.1016/j.addma.2017.02.003
+IN718-A,IN718,12,100-300,200-2500,Not given (100 assumed),40,Calibration,7,5,10.1016/j.finel.2017.07.002
+IN718-B,IN718,12,75-300,800-2200,Not given (100 assumed),40,Independent Test,11,1,10.1007/s00170-019-03655-9
+IN625-A,IN625,8,50-300,500,62.0,60,Calibration,5,3,10.1016/j.addma.2020.101504
+IN625-B,IN625,15,169-195,725-875,100.0,20,Independent Test,15,0,10.1016/j.ijmachtools.2017.03.004

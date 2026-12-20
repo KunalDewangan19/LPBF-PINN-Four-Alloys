@@ -1,0 +1,5 @@
+Alloy,Density (kg/m3),Solidus (K),Liquidus (K),k_eff (W/m K),c_eff (J/kg K),alpha_eff (mm2/s),Source
+Ti-6Al-4V,4000.0,1878.0,1928.0,17.6,513.8,8.56,"Mukherjee et al. (2018), Table 1"
+SS316L,7800.0,1693.0,1733.0,22.38,567.7,5.05,"Mukherjee et al. (2018), Table 1 (SS 316)"
+IN718,8100.0,1533.0,1609.0,20.37,380.4,6.61,"Mukherjee et al. (2018), Table 1"
+IN625,8440.0,1563.15,1623.15,19.95,569.5,4.15,Special Metals SMC-063 (linearly extrapolated)

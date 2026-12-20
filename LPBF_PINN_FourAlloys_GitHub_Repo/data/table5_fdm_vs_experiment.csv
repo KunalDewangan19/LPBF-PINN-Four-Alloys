@@ -1,0 +1,12 @@
+Alloy,Dataset,Regime,n,MAPE W (%),MAPE D (%),Bias W (%),Bias D (%),R2 W,R2 D
+Ti-6Al-4V,Ti64-A,Conduction-like,15,36.7,38.1,-36.7,-19.2,0.3,0.8
+Ti-6Al-4V,Ti64-A,Deep,1,21.3,51.4,-21.3,-51.4,,
+SS316L,SS316L-A,Conduction-like,4,4.6,7.5,4.6,-7.5,0.8,0.4
+SS316L,SS316L-A,Deep,2,10.7,22.4,10.7,-22.4,0.4,-4.3
+IN718,IN718-A,Conduction-like,7,18.8,12.3,-18.8,8.6,0.4,0.9
+IN718,IN718-A,Deep,5,8.9,49.0,-8.9,-49.0,0.9,-1.4
+IN718,IN718-B,Conduction-like,11,41.8,32.4,-41.8,-8.7,-0.6,0.8
+IN718,IN718-B,Deep,1,21.4,43.5,-21.4,-43.5,,
+IN625,IN625-A,Conduction-like,5,51.3,29.7,-51.3,4.4,-5.1,0.5
+IN625,IN625-A,Deep,3,29.3,62.1,-29.3,-62.1,-64.2,-5.3
+IN625,IN625-B,Conduction-like,15,44.5,6.9,-44.5,-3.7,-40.1,0.2
